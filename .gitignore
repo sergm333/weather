@@ -1,0 +1,9 @@
+﻿.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+streamlit.out.log
+streamlit.err.log
+run.out.log
+run.err.log
+.DS_Store

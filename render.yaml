@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: weather-streamlit-app
+    runtime: docker
+    autoDeploy: true
+    envVars:
+      - key: OPENWEATHER_API_KEY
+        sync: false
